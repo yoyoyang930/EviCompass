@@ -3,7 +3,7 @@
   "status": "passed",
   "scope": "Fresh untrained evidence adapter and LoRA; no optimizer step, no checkpoint saved, no accuracy claim.",
   "python_version": "3.12.10",
-  "model_path": "C:\\dkq\\AIOPS2026竞赛\\aiops-challenge-2026\\TimeRadar_LLM\\synthetic_reasoning\\models\\Qwen2.5-1.5B-Instruct",
+  "model_path": "Qwen/Qwen2.5-1.5B-Instruct",
   "optimizer_updates": 0,
   "accuracy_evaluated": false,
   "config": {
