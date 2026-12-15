@@ -1,0 +1,7 @@
+{
+  "seed": 17,
+  "batch_size": 8,
+  "evidence_steps": 384,
+  "policy_steps": 96,
+  "record_initial_answer": true
+}

@@ -1,0 +1,138 @@
+{
+  "questions": 1,
+  "accuracy_count": 1,
+  "accuracy": 0.0,
+  "answer_accuracy_count": 1,
+  "answer_accuracy": 0.0,
+  "rouge_count": 1,
+  "rouge_l": 0.8333333333333334,
+  "fact_slots": 1,
+  "fact_accuracy": 0.0,
+  "auxiliary_fact_accuracy": 0.0,
+  "initial_perception_fact_accuracy": null,
+  "all_facts_accuracy": 0.0,
+  "necessary_joint_count": 0,
+  "J_E": null,
+  "Joint3": null,
+  "Joint4": null,
+  "positive_f1": 0.0,
+  "action_rationale_joint": null,
+  "probability": {
+    "count": 1,
+    "brier": 0.3237631770780922,
+    "nll": 0.8416516275673092,
+    "ece10": 0.5690019130706787
+  },
+  "mean_usage": {
+    "calls": 1.0,
+    "new_raw": 0.0,
+    "returned": 4.0,
+    "initial_raw": 32.0,
+    "input_tokens": 20904.0,
+    "output_tokens": 14.0,
+    "model_calls": 7.0
+  },
+  "usage_coverage": {
+    "calls": 1,
+    "new_raw": 1,
+    "returned": 1,
+    "initial_raw": 1,
+    "input_tokens": 1,
+    "output_tokens": 1,
+    "model_calls": 1
+  },
+  "missing_predictions": 0,
+  "by_capability": {
+    "U": {
+      "questions": 1,
+      "accuracy_count": 1,
+      "accuracy": 0.0,
+      "answer_accuracy_count": 1,
+      "answer_accuracy": 0.0,
+      "rouge_count": 1,
+      "rouge_l": 0.8333333333333334,
+      "fact_slots": 1,
+      "fact_accuracy": 0.0,
+      "auxiliary_fact_accuracy": 0.0,
+      "initial_perception_fact_accuracy": null,
+      "all_facts_accuracy": 0.0,
+      "necessary_joint_count": 0,
+      "J_E": null,
+      "Joint3": null,
+      "Joint4": null,
+      "positive_f1": 0.0,
+      "action_rationale_joint": null,
+      "probability": {
+        "count": 1,
+        "brier": 0.3237631770780922,
+        "nll": 0.8416516275673092,
+        "ece10": 0.5690019130706787
+      },
+      "mean_usage": {
+        "calls": 1.0,
+        "new_raw": 0.0,
+        "returned": 4.0,
+        "initial_raw": 32.0,
+        "input_tokens": 20904.0,
+        "output_tokens": 14.0,
+        "model_calls": 7.0
+      },
+      "usage_coverage": {
+        "calls": 1,
+        "new_raw": 1,
+        "returned": 1,
+        "initial_raw": 1,
+        "input_tokens": 1,
+        "output_tokens": 1,
+        "model_calls": 1
+      }
+    }
+  },
+  "by_dataset": {
+    "synthetic_fixture": {
+      "questions": 1,
+      "accuracy_count": 1,
+      "accuracy": 0.0,
+      "answer_accuracy_count": 1,
+      "answer_accuracy": 0.0,
+      "rouge_count": 1,
+      "rouge_l": 0.8333333333333334,
+      "fact_slots": 1,
+      "fact_accuracy": 0.0,
+      "auxiliary_fact_accuracy": 0.0,
+      "initial_perception_fact_accuracy": null,
+      "all_facts_accuracy": 0.0,
+      "necessary_joint_count": 0,
+      "J_E": null,
+      "Joint3": null,
+      "Joint4": null,
+      "positive_f1": 0.0,
+      "action_rationale_joint": null,
+      "probability": {
+        "count": 1,
+        "brier": 0.3237631770780922,
+        "nll": 0.8416516275673092,
+        "ece10": 0.5690019130706787
+      },
+      "mean_usage": {
+        "calls": 1.0,
+        "new_raw": 0.0,
+        "returned": 4.0,
+        "initial_raw": 32.0,
+        "input_tokens": 20904.0,
+        "output_tokens": 14.0,
+        "model_calls": 7.0
+      },
+      "usage_coverage": {
+        "calls": 1,
+        "new_raw": 1,
+        "returned": 1,
+        "initial_raw": 1,
+        "input_tokens": 1,
+        "output_tokens": 1,
+        "model_calls": 1
+      }
+    }
+  },
+  "metric_units": "accuracy/joint/F1: percent; ROUGE-L/Brier/NLL/ECE: unscaled; DBPA U/P accuracy: fact slots"
+}

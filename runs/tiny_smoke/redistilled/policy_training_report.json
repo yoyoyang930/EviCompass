@@ -1,0 +1,22 @@
+{
+  "stage": "policy",
+  "updates": 1,
+  "samples": 1,
+  "training_states": 4,
+  "aggregation_rounds": 1,
+  "state_origins": {
+    "initial": 1,
+    "exploration": 3,
+    "teacher": 1,
+    "policy": 2
+  },
+  "history": [
+    {
+      "step": 1,
+      "loss": 1.4984724521636963,
+      "gradient_norm": 1.1249512434005737,
+      "aggregation_round": 0,
+      "states": 3
+    }
+  ]
+}

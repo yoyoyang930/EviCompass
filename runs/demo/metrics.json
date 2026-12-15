@@ -1,0 +1,270 @@
+{
+  "questions": 8,
+  "accuracy_count": 8,
+  "accuracy": 100.0,
+  "answer_accuracy_count": 8,
+  "answer_accuracy": 100.0,
+  "rouge_count": 8,
+  "rouge_l": 1.0,
+  "fact_slots": 8,
+  "fact_accuracy": 100.0,
+  "auxiliary_fact_accuracy": 100.0,
+  "initial_perception_fact_accuracy": null,
+  "all_facts_accuracy": 100.0,
+  "necessary_joint_count": 4,
+  "J_E": 100.0,
+  "Joint3": null,
+  "Joint4": null,
+  "positive_f1": 100.0,
+  "action_rationale_joint": null,
+  "probability": {
+    "count": 0,
+    "brier": null,
+    "nll": null,
+    "ece10": null
+  },
+  "mean_usage": {
+    "calls": 2.0,
+    "new_raw": 0.0,
+    "returned": 64.0,
+    "initial_raw": 64.0,
+    "input_tokens": 0.0,
+    "output_tokens": 0.0,
+    "model_calls": 0.0
+  },
+  "usage_coverage": {
+    "calls": 8,
+    "new_raw": 8,
+    "returned": 8,
+    "initial_raw": 8,
+    "input_tokens": 8,
+    "output_tokens": 8,
+    "model_calls": 8
+  },
+  "missing_predictions": 0,
+  "by_capability": {
+    "U": {
+      "questions": 2,
+      "accuracy_count": 2,
+      "accuracy": 100.0,
+      "answer_accuracy_count": 2,
+      "answer_accuracy": 100.0,
+      "rouge_count": 2,
+      "rouge_l": 1.0,
+      "fact_slots": 2,
+      "fact_accuracy": 100.0,
+      "auxiliary_fact_accuracy": 100.0,
+      "initial_perception_fact_accuracy": null,
+      "all_facts_accuracy": 100.0,
+      "necessary_joint_count": 0,
+      "J_E": null,
+      "Joint3": null,
+      "Joint4": null,
+      "positive_f1": 100.0,
+      "action_rationale_joint": null,
+      "probability": {
+        "count": 0,
+        "brier": null,
+        "nll": null,
+        "ece10": null
+      },
+      "mean_usage": {
+        "calls": 2.0,
+        "new_raw": 0.0,
+        "returned": 64.0,
+        "initial_raw": 64.0,
+        "input_tokens": 0.0,
+        "output_tokens": 0.0,
+        "model_calls": 0.0
+      },
+      "usage_coverage": {
+        "calls": 2,
+        "new_raw": 2,
+        "returned": 2,
+        "initial_raw": 2,
+        "input_tokens": 2,
+        "output_tokens": 2,
+        "model_calls": 2
+      }
+    },
+    "P": {
+      "questions": 2,
+      "accuracy_count": 2,
+      "accuracy": 100.0,
+      "answer_accuracy_count": 2,
+      "answer_accuracy": 100.0,
+      "rouge_count": 2,
+      "rouge_l": 1.0,
+      "fact_slots": 2,
+      "fact_accuracy": 100.0,
+      "auxiliary_fact_accuracy": 100.0,
+      "initial_perception_fact_accuracy": null,
+      "all_facts_accuracy": 100.0,
+      "necessary_joint_count": 0,
+      "J_E": null,
+      "Joint3": null,
+      "Joint4": null,
+      "positive_f1": 100.0,
+      "action_rationale_joint": null,
+      "probability": {
+        "count": 0,
+        "brier": null,
+        "nll": null,
+        "ece10": null
+      },
+      "mean_usage": {
+        "calls": 2.0,
+        "new_raw": 0.0,
+        "returned": 64.0,
+        "initial_raw": 64.0,
+        "input_tokens": 0.0,
+        "output_tokens": 0.0,
+        "model_calls": 0.0
+      },
+      "usage_coverage": {
+        "calls": 2,
+        "new_raw": 2,
+        "returned": 2,
+        "initial_raw": 2,
+        "input_tokens": 2,
+        "output_tokens": 2,
+        "model_calls": 2
+      }
+    },
+    "R": {
+      "questions": 2,
+      "accuracy_count": 2,
+      "accuracy": 100.0,
+      "answer_accuracy_count": 2,
+      "answer_accuracy": 100.0,
+      "rouge_count": 2,
+      "rouge_l": 1.0,
+      "fact_slots": 2,
+      "fact_accuracy": 100.0,
+      "auxiliary_fact_accuracy": 100.0,
+      "initial_perception_fact_accuracy": null,
+      "all_facts_accuracy": 100.0,
+      "necessary_joint_count": 2,
+      "J_E": 100.0,
+      "Joint3": null,
+      "Joint4": null,
+      "positive_f1": 100.0,
+      "action_rationale_joint": null,
+      "probability": {
+        "count": 0,
+        "brier": null,
+        "nll": null,
+        "ece10": null
+      },
+      "mean_usage": {
+        "calls": 2.0,
+        "new_raw": 0.0,
+        "returned": 64.0,
+        "initial_raw": 64.0,
+        "input_tokens": 0.0,
+        "output_tokens": 0.0,
+        "model_calls": 0.0
+      },
+      "usage_coverage": {
+        "calls": 2,
+        "new_raw": 2,
+        "returned": 2,
+        "initial_raw": 2,
+        "input_tokens": 2,
+        "output_tokens": 2,
+        "model_calls": 2
+      }
+    },
+    "D": {
+      "questions": 2,
+      "accuracy_count": 2,
+      "accuracy": 100.0,
+      "answer_accuracy_count": 2,
+      "answer_accuracy": 100.0,
+      "rouge_count": 2,
+      "rouge_l": 1.0,
+      "fact_slots": 2,
+      "fact_accuracy": 100.0,
+      "auxiliary_fact_accuracy": 100.0,
+      "initial_perception_fact_accuracy": null,
+      "all_facts_accuracy": 100.0,
+      "necessary_joint_count": 2,
+      "J_E": 100.0,
+      "Joint3": null,
+      "Joint4": null,
+      "positive_f1": 100.0,
+      "action_rationale_joint": null,
+      "probability": {
+        "count": 0,
+        "brier": null,
+        "nll": null,
+        "ece10": null
+      },
+      "mean_usage": {
+        "calls": 2.0,
+        "new_raw": 0.0,
+        "returned": 64.0,
+        "initial_raw": 64.0,
+        "input_tokens": 0.0,
+        "output_tokens": 0.0,
+        "model_calls": 0.0
+      },
+      "usage_coverage": {
+        "calls": 2,
+        "new_raw": 2,
+        "returned": 2,
+        "initial_raw": 2,
+        "input_tokens": 2,
+        "output_tokens": 2,
+        "model_calls": 2
+      }
+    }
+  },
+  "by_dataset": {
+    "synthetic_fixture": {
+      "questions": 8,
+      "accuracy_count": 8,
+      "accuracy": 100.0,
+      "answer_accuracy_count": 8,
+      "answer_accuracy": 100.0,
+      "rouge_count": 8,
+      "rouge_l": 1.0,
+      "fact_slots": 8,
+      "fact_accuracy": 100.0,
+      "auxiliary_fact_accuracy": 100.0,
+      "initial_perception_fact_accuracy": null,
+      "all_facts_accuracy": 100.0,
+      "necessary_joint_count": 4,
+      "J_E": 100.0,
+      "Joint3": null,
+      "Joint4": null,
+      "positive_f1": 100.0,
+      "action_rationale_joint": null,
+      "probability": {
+        "count": 0,
+        "brier": null,
+        "nll": null,
+        "ece10": null
+      },
+      "mean_usage": {
+        "calls": 2.0,
+        "new_raw": 0.0,
+        "returned": 64.0,
+        "initial_raw": 64.0,
+        "input_tokens": 0.0,
+        "output_tokens": 0.0,
+        "model_calls": 0.0
+      },
+      "usage_coverage": {
+        "calls": 8,
+        "new_raw": 8,
+        "returned": 8,
+        "initial_raw": 8,
+        "input_tokens": 8,
+        "output_tokens": 8,
+        "model_calls": 8
+      }
+    }
+  },
+  "metric_units": "accuracy/joint/F1: percent; ROUGE-L/Brier/NLL/ECE: unscaled; DBPA U/P accuracy: fact slots"
+}

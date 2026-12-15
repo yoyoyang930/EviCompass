@@ -1,0 +1,16 @@
+{
+  "completed_at_utc": "2026-12-15T00:31:17.411544+00:00",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "executable": "C:\\dkq\\AIOPS2026竞赛\\aiops-challenge-2026\\.venv-timeradar\\Scripts\\python.exe",
+  "packages": {
+    "numpy": "2.5.4",
+    "torch": "2.6.0+cu124",
+    "transformers": "4.40.1"
+  },
+  "tests": 104,
+  "passed": 104,
+  "failures": 0,
+  "errors": 0,
+  "skipped": [],
+  "successful": true
+}

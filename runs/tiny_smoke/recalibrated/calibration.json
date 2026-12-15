@@ -1,0 +1,12 @@
+{
+  "temperature": 148.4131591025716,
+  "nll_before": 0.8362956880607018,
+  "nll_after": 0.694051646800276,
+  "questions": 1,
+  "records": 2,
+  "log_temperature_bounds": [
+    -5.0,
+    5.0
+  ],
+  "stage": "calibration"
+}

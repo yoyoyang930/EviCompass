@@ -1,0 +1,125 @@
+{
+  "check": "real_local_qwen_interface_and_gradient_smoke",
+  "status": "passed",
+  "scope": "Fresh untrained evidence adapter and LoRA; no optimizer step, no checkpoint saved, no accuracy claim.",
+  "python_version": "3.12.10",
+  "model_path": "C:\\dkq\\AIOPS2026竞赛\\aiops-challenge-2026\\TimeRadar_LLM\\synthetic_reasoning\\models\\Qwen2.5-1.5B-Instruct",
+  "optimizer_updates": 0,
+  "accuracy_evaluated": false,
+  "config": {
+    "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "seed": 17,
+    "levels": 1,
+    "localization_bins": 8,
+    "local_lengths": [
+      32
+    ],
+    "rotation_orders": [
+      0.0
+    ],
+    "min_points": 16,
+    "max_calls": 1,
+    "max_new_raw": 128,
+    "max_returned": 16,
+    "initial_cells": 2,
+    "grid_stride": 32,
+    "max_action_candidates": 32,
+    "tokens_per_branch": 12,
+    "adapter_width": 64,
+    "adapter_heads": 4,
+    "adapter_layers": 2,
+    "adapter_ff": 128,
+    "lora_rank": 4,
+    "lora_alpha": 8.0,
+    "evidence_weight": 0.2,
+    "fact_weight": 0.2,
+    "cost_weight": 0.05,
+    "call_cost": 0.5,
+    "evidence_steps": 384,
+    "policy_steps": 96,
+    "batch_size": 4,
+    "lora_lr": 0.0002,
+    "adapter_lr": 0.001,
+    "weight_decay": 0.01,
+    "adam_beta1": 0.9,
+    "adam_beta2": 0.999,
+    "adam_epsilon": 1e-08,
+    "grad_clip": 1.0,
+    "evidence_warmup": 20,
+    "policy_warmup": 8,
+    "lr_final_ratio": 0.1,
+    "confidence_floor": 0.05,
+    "probability_floor": 1e-06,
+    "denominator_epsilon": 1e-12,
+    "tie_tolerance": 1e-06,
+    "max_answer_tokens": 16,
+    "max_context_tokens": 16384,
+    "teacher_depth": 2,
+    "aggregation_rounds": 1,
+    "record_initial_answer": false
+  },
+  "torch_version": "2.6.0+cu124",
+  "transformers_version": "4.40.1",
+  "cuda_runtime": "12.4",
+  "cuda_available": true,
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 3090 Ti",
+    "total_memory_bytes": 25756696576,
+    "compute_capability": [
+      8,
+      6
+    ]
+  },
+  "load_seconds": 4.5349864000454545,
+  "device": "cuda",
+  "base_dtype": "torch.bfloat16",
+  "backbone_class": "Qwen2ForCausalLM",
+  "hidden_size": 1536,
+  "lora_modules": 56,
+  "base_parameters_frozen_at_inference": true,
+  "initial_branch_count": 2,
+  "single_branch_judgment": {
+    "logits": [
+      26.875,
+      29.375
+    ],
+    "probabilities": [
+      0.07585817575454712,
+      0.9241418242454529
+    ]
+  },
+  "probabilities_normalized": true,
+  "legal_action_count": 3,
+  "policy_choice": "tool_64b1db6e9d8aafe4017b",
+  "policy_choice_legal": true,
+  "executed_action_kind": "localize",
+  "untrained_interface_output": {
+    "answer": "The mean is above 0.5.",
+    "answer_index": 1,
+    "facts": {
+      "level": "above_threshold"
+    },
+    "facts_origin": "final_answer",
+    "model_kind": "qwen_evicompass_untrained_until_checkpoint"
+  },
+  "final_answer_interface_valid": true,
+  "inference_usage": {
+    "model_calls": 8,
+    "input_tokens": 8389,
+    "output_tokens": 22
+  },
+  "single_backward_loss": 3.8955419063568115,
+  "adapter_gradient_nonzero": true,
+  "evidence_lora_gradient_nonzero": true,
+  "policy_lora_gradients_absent": true,
+  "base_gradients_absent": true,
+  "base_parameters_still_frozen": true,
+  "usage_including_backward_forward": {
+    "model_calls": 9,
+    "input_tokens": 9079,
+    "output_tokens": 23
+  },
+  "peak_cuda_allocated_bytes": 6207946752,
+  "peak_cuda_reserved_bytes": 8279556096,
+  "elapsed_seconds": 8.081264400854707
+}

@@ -1,0 +1,15 @@
+{
+  "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "seed": 17,
+  "levels": 3,
+  "localization_bins": 8,
+  "local_lengths": [32, 64, 128],
+  "rotation_orders": [0.0, 0.5, 1.0, 1.25],
+  "max_calls": 2,
+  "max_new_raw": 128,
+  "max_returned": 128,
+  "tokens_per_branch": 12,
+  "evidence_steps": 384,
+  "policy_steps": 96,
+  "batch_size": 4
+}

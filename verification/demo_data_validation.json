@@ -1,0 +1,11 @@
+{
+  "samples": 40,
+  "source_groups": 10,
+  "splits": {
+    "read": 8,
+    "route": 8,
+    "cal": 8,
+    "val": 8,
+    "test": 8
+  }
+}

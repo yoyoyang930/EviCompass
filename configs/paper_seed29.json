@@ -1,0 +1,6 @@
+{
+  "seed": 29,
+  "batch_size": 4,
+  "evidence_steps": 384,
+  "policy_steps": 96
+}

@@ -1,0 +1,8 @@
+{
+  "scope": "project source, tests, scripts, configurations, requirements, and documentation; runtime artifacts excluded",
+  "files_scanned": 35,
+  "chinese_character_matches": [],
+  "valid_json_examples": 3,
+  "valid_python_examples": 3,
+  "valid_local_document_links": 4
+}

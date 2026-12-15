@@ -1,0 +1,154 @@
+{
+  "generated_at_utc": "2026-12-15T00:33:57.691457+00:00",
+  "version": "1.0.0",
+  "status": "reference implementation; historical benchmark reproduction not claimed",
+  "manuscript_sha256": {
+    "../EviCompass_Overleaf_Final/sec/3_problem_definition.tex": "548d035dc08b6c76460c0d35fc96289bf679f2a5e54075b89c165d657853bbfb",
+    "../EviCompass_Overleaf_Final/sec/4_method.tex": "0c24c4e79d83a81c5c58397661247f681232a3e6e1b54dee756935c7ae9093e6",
+    "../EviCompass_Overleaf_Final/sec/appendix_training.tex": "14714b06341dba4cc24d0e92ba504b2c376a861a88d3f815259deb94af3119d5",
+    "../EviCompass_Overleaf_Final/sec/appendix_experiment_protocol.tex": "7ac5504515e3a8fe6208f0e26dfc543a7a1993afac345e711d3b8615a55a09f2",
+    "../EviCompass_Overleaf_Final/sec/appendix_task_requirements.tex": "bece3adae446f69906c36f02b77b29201cb132d65ac0a60791214c19212f931e"
+  },
+  "files": {
+    ".gitignore": {
+      "bytes": 89,
+      "sha256": "a556cd016f640d000d2eacccd7a0b2c2d69296e233475af654c137688c722867"
+    },
+    "configs/dbpa.json": {
+      "bytes": 116,
+      "sha256": "81dc8f395d9da58eec5a83faf1cc138bf2a38a66a883e5c8001108376487bd76"
+    },
+    "configs/paper.json": {
+      "bytes": 338,
+      "sha256": "eb79cbb1b4c18e566357ab91f37816735cc6416bd1ddce60dc430c585c74b36c"
+    },
+    "configs/paper_seed29.json": {
+      "bytes": 83,
+      "sha256": "577b192d9b808605900bf6a67e0140ccd0e1528320b1d5403ccc683fb46ebf37"
+    },
+    "docs/DATA_FORMAT.md": {
+      "bytes": 10054,
+      "sha256": "f9c797ba01392957424124daea1bb1fe3cd680c5129d085471c6ac52252b26b5"
+    },
+    "docs/IMPORTING.md": {
+      "bytes": 8204,
+      "sha256": "a3578618fdc699c0558351bf2dc7a6120bc6aca325328280ae25ea8bdbe2eb58"
+    },
+    "docs/TRAINING.md": {
+      "bytes": 13575,
+      "sha256": "20a62d1ff6a935836c8247e4b343a2acf168d32f2e55f5b4ffbbc2301fc3182d"
+    },
+    "evicompass/__init__.py": {
+      "bytes": 260,
+      "sha256": "7069c1a4a068075c2648b1f381b53336280f4dfb579661e3e708c186c488ad24"
+    },
+    "evicompass/__main__.py": {
+      "bytes": 61,
+      "sha256": "3129adff95e0f38b87ab34cddfc27082c7892bcaec267ff5d40f160fdf55b44a"
+    },
+    "evicompass/cli.py": {
+      "bytes": 17953,
+      "sha256": "7d9ef158353ba8606fe28785089ec629168ad1444e0e27dd79ff07531f75489b"
+    },
+    "evicompass/config.py": {
+      "bytes": 3310,
+      "sha256": "6fa3370d62b863e8cb63abdf94c5c1899c52aa1acf3e395d2e9fef976460c988"
+    },
+    "evicompass/data.py": {
+      "bytes": 15745,
+      "sha256": "a445ca302fcff87b3571fb504955f8b600d2d5f7640028c850597736f2f2604f"
+    },
+    "evicompass/engine.py": {
+      "bytes": 38925,
+      "sha256": "836219d3523f7168492f1b5e7eba65473d9865b3f2fc5d213d97759869c568cb"
+    },
+    "evicompass/evaluation.py": {
+      "bytes": 15297,
+      "sha256": "a650970de786cb01c2e663a3c2e8e51c7ca7829d79bf7d4f9ed740a9515786b6"
+    },
+    "evicompass/fusion.py": {
+      "bytes": 6355,
+      "sha256": "a5b9bd9f10fe6d4899cd3b0d4418acaa6defb1b7804e847810d7740c6f48ddec"
+    },
+    "evicompass/importers.py": {
+      "bytes": 22260,
+      "sha256": "2844d79a13120f13a8641916832b2c5c0017ddb7720a85b731f789f4c4e066bd"
+    },
+    "evicompass/models.py": {
+      "bytes": 53045,
+      "sha256": "fb68f9f002919f134edfba7f6bec1c4413339137f8b5726ae3cf638124fef553"
+    },
+    "evicompass/numeric.py": {
+      "bytes": 14716,
+      "sha256": "a099000112179a18b515738925fb3206382d9dbea110355c40407363f737c344"
+    },
+    "evicompass/schema.py": {
+      "bytes": 10393,
+      "sha256": "b746278360b0971c9dd4439ac00d033768a2ea48513c7ad12e27a6eca817be55"
+    },
+    "evicompass/training.py": {
+      "bytes": 31054,
+      "sha256": "b20f894e1fc55af05d949e3d93709efa1d6e36c65639b393ab65d2892a2f016f"
+    },
+    "IMPLEMENTATION_CONTRACT.md": {
+      "bytes": 6038,
+      "sha256": "75087b341414a1069b636348cdb1e1b165446acf8636043fb3f2ce43dda16c0f"
+    },
+    "pyproject.toml": {
+      "bytes": 507,
+      "sha256": "5561ab4960214ddf2398814afe83329446d0ab27245e80bd798cf7cdb61c936e"
+    },
+    "README.md": {
+      "bytes": 6630,
+      "sha256": "86e279036ac85c86a97426fb16c9976f397826c74cbab60c86df9b2ac3c8025e"
+    },
+    "requirements-train.txt": {
+      "bytes": 74,
+      "sha256": "b9db6b30ae308c2f308a182d2c8e745346cf65533f2ebbb8c37e837ecbcfc387"
+    },
+    "requirements.txt": {
+      "bytes": 15,
+      "sha256": "99f43573522565d7c480efd1f954892948033915df6a4e685327e995d3396eb6"
+    },
+    "scripts/build_manifest.py": {
+      "bytes": 1706,
+      "sha256": "a4cb6b11e94270cdf3b7f3b9d71e8bc26463d76087dc7c4f20b41bc690a830df"
+    },
+    "scripts/check_qwen.py": {
+      "bytes": 8531,
+      "sha256": "5698b8fbe57ac9635cbd0a7d7250a1f48f8237b8fd6ca1888687e519989bbb9a"
+    },
+    "scripts/verify.py": {
+      "bytes": 1929,
+      "sha256": "dfcac1f8280e3c909f262c717a95504a28f5e19138dac7fe3bd1ec6655009bab"
+    },
+    "tests/test_cli.py": {
+      "bytes": 3289,
+      "sha256": "c25b22b71d75c84abdd17bb3de6925bf56a3cda4562c6579254cef013c10e0f6"
+    },
+    "tests/test_data_training_evaluation.py": {
+      "bytes": 19422,
+      "sha256": "b2f93a5937283733f5fe525416a2027708d9f605066e4c04a4a0f1174d56ea90"
+    },
+    "tests/test_engine.py": {
+      "bytes": 18503,
+      "sha256": "306b19a289069c1e542e1f7cfebbbb5462853b092b47c4a0b2b36438c2d1cf38"
+    },
+    "tests/test_fusion.py": {
+      "bytes": 6662,
+      "sha256": "302943a22fe16dc9f7221736c099445e67015590c678d1aa1d6bafa235cee32d"
+    },
+    "tests/test_importers.py": {
+      "bytes": 10060,
+      "sha256": "fc8cba105f93984004c723798d5b4a7d214a8a987dce0159a99a86f8d8ad2b82"
+    },
+    "tests/test_models.py": {
+      "bytes": 16034,
+      "sha256": "f86e99ac7f54eaa3c36bad52764292d0efbfedeabdb796afd8dac6c6d02d5783"
+    },
+    "tests/test_numeric.py": {
+      "bytes": 9229,
+      "sha256": "ef0cc3d50036dc75a225d4525f124b147af9e6cbf05ebaebc28795c3d4400e3a"
+    }
+  }
+}
